@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "457541727054",
+    "project_id": "agroalerta-1c66a",
+    "storage_bucket": "agroalerta-1c66a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:457541727054:android:bdfcc34e1dc8b9fdaa241f",
+        "android_client_info": {
+          "package_name": "com.example.agroalerta"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtX8dMBv6aanmzwcW69GxuMBWR8PFEXuI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
